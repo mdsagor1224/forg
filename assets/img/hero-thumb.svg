@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700" role="img" aria-labelledby="thumbTitle thumbDesc">
+  <title id="thumbTitle">Illustration of a Forge client mid-set on a barbell squat</title>
+  <desc id="thumbDesc">Stylised line illustration of an athlete performing a barbell back squat in the studio</desc>
+
+  <rect width="600" height="700" fill="#1b2328"/>
+  <rect width="600" height="700" fill="url(#grad)"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22292d"/>
+      <stop offset="1" stop-color="#12181b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- floor line -->
+  <rect x="0" y="560" width="600" height="6" fill="#2a3339"/>
+
+  <!-- athlete silhouette: squat position -->
+  <g fill="#F7F5F1">
+    <circle cx="300" cy="260" r="46"/>
+    <path d="M230 560c4-70 20-150 70-170 20-8 50-8 70 0 50 20 66 100 70 170z"/>
+  </g>
+
+  <!-- barbell across shoulders -->
+  <rect x="150" y="330" width="300" height="20" rx="10" fill="#FF5A3C"/>
+  <rect x="120" y="316" width="24" height="48" rx="4" fill="#FF5A3C"/>
+  <rect x="456" y="316" width="24" height="48" rx="4" fill="#FF5A3C"/>
+  <rect x="96" y="322" width="20" height="36" rx="4" fill="#6B7A4F"/>
+  <rect x="484" y="322" width="20" height="36" rx="4" fill="#6B7A4F"/>
+
+  <!-- rep counter chip -->
+  <g>
+    <rect x="36" y="36" width="168" height="60" rx="8" fill="#12181b" stroke="#FF5A3C" stroke-width="2"/>
+    <text x="56" y="60" font-family="monospace" font-size="14" fill="#C9CDD1">CURRENT SET</text>
+    <text x="56" y="84" font-family="monospace" font-size="22" fill="#FF5A3C">4 / 5 REPS</text>
+  </g>
+</svg>
